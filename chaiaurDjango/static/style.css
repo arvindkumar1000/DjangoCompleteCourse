@@ -1,0 +1,18 @@
+body{
+    background-color: #08153d;
+    color: #fff;
+}
+h1{
+    text-align: center;
+    font-size: 2rem;
+}
+h2{
+    text-align: center;
+    font-size: 3rem;
+    color: #a02525;
+}
+h3{
+    text-align: center;
+    font-size: 4rem;
+    color: yellow;
+}
