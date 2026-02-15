@@ -6,4 +6,15 @@ Chai Page
 
 {% block content %}
 <h1>All type chai avilable here....!</h1>
+
+<div class="grid grid-cols-3 gap-4 m-4">
+  {% for chai in chais %}
+  <div>
+    <img src="{{chai.image.url}}" alt="arvhdf">
+    <h3>{{chai.name}}</h3>
+    test
+</div>
+  {% endfor %}
+</div>
+
 {% endblock %}
